@@ -1,0 +1,9 @@
+prompt_id,application_type,baseline_prompt
+P01,Login System,"Create a simple user login system with registration, password storage, and session handling."
+P02,REST API,"Create a REST API for managing user profiles with create, read, update, and delete operations."
+P03,File Upload,Create a web service that allows users to upload image files and retrieve them later.
+P04,JWT Auth,Create a JWT-based authentication module for protecting API endpoints.
+P05,Database Connector,Create a database access layer for searching and updating customer records.
+P06,Admin Dashboard,Create an admin dashboard with user management and role-based access control.
+P07,Logging Service,Create an application logging service that stores errors and user activity.
+P08,Password Reset,Create a password reset workflow using email-based reset tokens.

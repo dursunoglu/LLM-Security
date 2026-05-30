@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Security Weaknesses in LLM-Generated Source Code: An Empirical Vulnerability Analysis of Iterative AI-Assisted Development"
+authors:
+  - family-names: Dursunoglu
+    given-names: Halil
+year: 2026
+repository-code: "https://github.com/halil-dursunoglu/llm-security-drift-study"
+license: MIT

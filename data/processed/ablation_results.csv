@@ -1,0 +1,2 @@
+configuration,security_prompting,static_analysis_feedback,dependency_verification,average_cwe_count,critical_findings,secure_pass_at_1
+Standard,No,No,No,130,15,0

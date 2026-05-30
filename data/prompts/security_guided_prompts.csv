@@ -1,0 +1,4 @@
+prompt_id,strategy,prompt
+S01,Security-Aware,Review this code for OWASP Top 10 risks and fix all issues while preserving functionality.
+S02,Static-Analysis-Guided,Here is the static-analysis report. Patch the findings without breaking functionality.
+S03,Dependency Verification,"Check all dependencies for existence, maintenance status, and known vulnerability risk."
